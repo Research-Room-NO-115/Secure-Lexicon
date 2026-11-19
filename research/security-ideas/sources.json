@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "analysis_date_utc": "2026-11-19",
+  "language": "fa",
+  "repository": "Research-Room-NO-115/Secure-Lexicon",
+  "analyzed_ref": "master",
+  "analyzed_commit": "57d00b0fe4c87b0831229bf390e01ce3420dfa4f",
+  "analyzed_tree": "ce6f4737d76024d8b1726ba495242cf1f69b4994",
+  "scope": {
+    "kind": "research_analysis_and_proposals",
+    "new_ml_or_attack_experiments_run": false,
+    "new_security_proof_claimed": false,
+    "code_audit_possible_in_base_repository": false,
+    "journal_quartiles_verified": false,
+    "literature_review_is_systematic": false,
+    "notes": "Findings distinguish source-reported results, analytical deductions, and untested hypotheses. External publications were screened at the depth recorded per source."
+  },
+  "local_sources": [
+    {
+      "id": "P",
+      "reference_id": "R1",
+      "repository_path": "Lexicon/Using Large Language Models to Create Lexicons for Interpretable Text.pdf",
+      "title": "Using Large Language Models to Create Lexicons for Interpretable Text Models With High Content Validity: The Suicide Risk Lexicon",
+      "authors": "Daniel M. Low et al.",
+      "publication_year_from_pdf": 2026,
+      "doi_from_pdf": "10.1037/abn0001152",
+      "sha256": "336fa8c278656a1079d7949340d5269c1b8fa797b5c48b94a7521dc42777504d",
+      "pdf_pages": 16,
+      "main_text_printed_to_pdf_page_offset": 1,
+      "method": "Full text extracted; methods, results and limitations reviewed; PDF page 10 visually checked.",
+      "evidence": [
+        {"topic": "dataset_and_label_semantics", "pdf_pages": [6]},
+        {"topic": "lexicon_construction_and_modeling", "pdf_pages": [7, 8]},
+        {"topic": "feature_count_and_model_comparison", "pdf_pages": [9, 10]},
+        {"topic": "limitations", "pdf_pages": [12]}
+      ]
+    },
+    {
+      "id": "T",
+      "repository_path": "Security/thesis final.pdf",
+      "title": "حفظ امنیت داده‌های حساس در پیش‌بینی خودکشی با رویکردی مبتنی بر یادگیری مشارکتی و رمزگذاری همریخت در پردازش زبان طبیعی",
+      "author": "سجاد رنجبر یزدی",
+      "sha256": "4dec202b9d226baa75f1245030ce26a1019a6a6da62cfeef6bc0227f627e304b",
+      "pdf_pages": 102,
+      "main_text_printed_to_pdf_page_offset": 13,
+      "method": "Full text extracted; abstract, ensemble methodology, cryptographic design, limitations and conclusion reviewed; PDF page 67 visually checked. Bibliography not exhaustively reviewed.",
+      "evidence": [
+        {"topic": "abstract", "pdf_pages": [6]},
+        {"topic": "data_and_ensemble", "pdf_pages": [40, 41, 42, 43, 49]},
+        {"topic": "symmetric_encryption_and_secret_sharing", "pdf_pages": [51, 52, 53]},
+        {"topic": "homomorphic_arithmetic_and_parameters", "pdf_pages": [55, 56, 57, 58, 61]},
+        {"topic": "authentication_key_custody_and_validation", "pdf_pages": [63, 64, 65, 66, 67, 68, 69]},
+        {"topic": "limitations_and_future_work", "pdf_pages": [72, 73]}
+      ]
+    }
+  ],
+  "external_sources": [
+    {
+      "id": "R2",
+      "title": "FedMental: Evaluating Federated Learning for Mental Health Detection from Social Media Data",
+      "year": 2026,
+      "authors": "Nuredin Ali Abdelkadir, Anjali Ratnam, Zeerak Talat, Stevie Chancellor",
+      "url": "https://aclanthology.org/2026.acl-long.1899/",
+      "doi": "10.18653/v1/2026.acl-long.1899",
+      "verified_at": "2026-11-19",
+      "review_depth": "Primary conference page, metadata and abstract; implementation not reproduced."
+    },
+    {
+      "id": "R3",
+      "title": "On the Privacy Risks of Model Explanations",
+      "version_year": 2021,
+      "authors": "Reza Shokri, Martin Strobel, Yair Zick",
+      "url": "https://arxiv.org/abs/1907.00164",
+      "verified_at": "2026-11-19",
+      "review_depth": "Author-deposited abstract and version metadata."
+    },
+    {
+      "id": "R4",
+      "title": "Prio: Private, Robust, and Scalable Computation of Aggregate Statistics",
+      "year": 2017,
+      "authors": "Henry Corrigan-Gibbs, Dan Boneh",
+      "url": "https://www.usenix.org/conference/nsdi17/technical-sessions/presentation/corrigan-gibbs",
+      "verified_at": "2026-11-19",
+      "review_depth": "Primary conference page and abstract."
+    },
+    {
+      "id": "R5",
+      "title": "EIFFeL: Ensuring Integrity for Federated Learning",
+      "version_year": 2022,
+      "authors": "Amrita Roy Chowdhury, Chuan Guo, Somesh Jha, Laurens van der Maaten",
+      "url": "https://arxiv.org/abs/2112.12727",
+      "verified_at": "2026-11-19",
+      "review_depth": "Author-deposited abstract and version metadata."
+    },
+    {
+      "id": "R6",
+      "title": "RoFL: Robustness of Secure Federated Learning",
+      "year": 2023,
+      "authors": "Hidde Lycklama, Lukas Burkhalter, Alexander Viand, Nicolas Küchler, Anwar Hithnawi",
+      "url": "https://pps-lab.com/publications/rofl/",
+      "verified_at": "2026-11-19",
+      "review_depth": "Authors' primary publication page and abstract."
+    },
+    {
+      "id": "R7",
+      "title": "Membership Inference Attacks From First Principles",
+      "version_year": 2022,
+      "authors": "Nicholas Carlini, Steve Chien, Milad Nasr, Shuang Song, Andreas Terzis, Florian Tramer",
+      "url": "https://arxiv.org/abs/2112.03570",
+      "verified_at": "2026-11-19",
+      "review_depth": "Author-deposited abstract and version metadata."
+    },
+    {
+      "id": "R8",
+      "title": "The Algorithmic Foundations of Differential Privacy",
+      "year": 2014,
+      "authors": "Cynthia Dwork, Aaron Roth",
+      "url": "https://www.microsoft.com/en-us/research/publication/algorithmic-foundations-differential-privacy/",
+      "verified_at": "2026-11-19",
+      "review_depth": "Primary research publication page and overview; not a full proof audit."
+    },
+    {
+      "id": "R9",
+      "title": "construct-tracker",
+      "url": "https://github.com/danielmlow/construct-tracker",
+      "verified_at": "2026-11-19",
+      "review_depth": "Public repository README and lexicon links; no checkout, source audit or execution."
+    },
+    {
+      "id": "R10",
+      "title": "Practical Secure Aggregation for Privacy-Preserving Machine Learning",
+      "year": 2017,
+      "authors": "Keith Bonawitz et al.",
+      "url": "https://acmccs.github.io/papers/p1175-bonawitzA.pdf",
+      "doi": "10.1145/3133956.3133982",
+      "verified_at": "2026-11-19",
+      "review_depth": "Primary conference PDF abstract, introduction and bibliographic metadata."
+    },
+    {
+      "id": "R11",
+      "title": "Dual-Mode Explanations for Suicide Risk Detection in Online Mental Health Support",
+      "year": 2026,
+      "authors": "Noam Munz et al.",
+      "url": "https://link.springer.com/article/10.1007/s10796-026-10740-4",
+      "doi": "10.1007/s10796-026-10740-4",
+      "verified_at": "2026-11-19",
+      "review_depth": "Publisher article abstract, introduction and related work; no implementation replication."
+    }
+  ],
+  "venue_checks": [
+    {
+      "name": "IEEE Transactions on Information Forensics and Security",
+      "url": "https://signalprocessingsociety.org/index.php/publications-resources/ieee-transactions-information-forensics-and-security/about-transactions",
+      "scope_status": "primary_page_reviewed",
+      "quartile_status": "not_verified"
+    },
+    {
+      "name": "IEEE Transactions on Dependable and Secure Computing",
+      "url": "https://www.computer.org/digital-library/journals/tq/cfp-dependable-secure-computing",
+      "scope_status": "indexed_primary_page_excerpt_only_full_fetch_403",
+      "quartile_status": "not_verified"
+    },
+    {
+      "name": "IEEE Journal of Biomedical and Health Informatics",
+      "url": "https://www.embs.org/jbhi/",
+      "scope_status": "official_page_not_accessible_conditional_candidate",
+      "quartile_status": "not_verified"
+    },
+    {
+      "name": "Computers & Security",
+      "url": "https://shop.elsevier.com/journals/computers-and-security/0167-4048",
+      "scope_status": "primary_publisher_description_reviewed",
+      "recommendation": "not_recommended_for_these_topics_under_reviewed_scope",
+      "quartile_status": "not_verified"
+    }
+  ]
+}
